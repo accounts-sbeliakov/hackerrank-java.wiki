@@ -1,8 +1,8 @@
 Welcome to the hackerrank-java wiki!
 
-[Release 1.13](#Release-113)
+[Release 1.13](#release-113)
 
-[Release 1.16](#Release-116)
+[Release 1.16](#release-116)
 
 # Release 1.13
 
